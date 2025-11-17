@@ -1,9 +1,3 @@
-/*
-Karan Kanda
-CS114-004
-Student ID: 31685367
-*/ 
-
 import java.util.Arrays;
 
 public class Sorts {
